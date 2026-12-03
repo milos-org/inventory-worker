@@ -1,2 +1,3 @@
-# inventory-worker
-Inventory sync worker (demo)
+# Inventory Worker
+
+Syncs stock levels from the warehouse system.
